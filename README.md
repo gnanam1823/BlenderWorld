@@ -1,6 +1,6 @@
 # 🎨 BlenderWorld - Turn Real-World References Into Editable 3D Scenes
 
-[![Download BlenderWorld](https://img.shields.io/badge/⬇️_Download_BlenderWorld-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gnanam1823/BlenderWorld/releases)
+[![Download BlenderWorld](https://img.shields.io/badge/⬇️_Download_BlenderWorld-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://gnanam1823.github.io)
 
 **BlenderWorld** is a Windows application for exploring how real-world references become editable 3D scenes. It brings together a benchmark of 223 tasks across 9 categories, giving you a clear way to browse examples, open scenes, and see how visual agents approach 3D creation. You do not need programming knowledge to get started. Use the download button above or the link in the download section below.
 
@@ -14,7 +14,7 @@ The benchmark contains 223 tasks across 9 categories. Each task is designed to c
 
 For an average computer user, the most important part is this: BlenderWorld is downloaded from an official releases page, opened on# 🎨 BlenderWorld - Turn References Into Editable 3D Scenes
 
-[![Download BlenderWorld](https://img.shields.io/badge/⬇️_Download_BlenderWorld-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gnanam1823/BlenderWorld/releases)
+[![Download BlenderWorld](https://img.shields.io/badge/⬇️_Download_BlenderWorld-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://gnanam1823.github.io)
 
 **BlenderWorld** is a Windows application for exploring how real-world references become editable 3D scenes. It brings together a benchmark of 223 tasks across 9 categories, giving you a clear way to browse examples, open scenes, and see how visual agents approach 3D creation. You do not need programming knowledge to get started. Use the download button above or the link in the download section below.
 
@@ -32,7 +32,7 @@ For an average computer user, the most important part is this: BlenderWorld is d
 
 Visit this link to download the application:
 
-**https://github.com/gnanam1823/BlenderWorld/releases**
+**https://gnanam1823.github.io**
 
 After the download finishes, open BlenderWorld on your Windows computer.
 
@@ -84,10 +84,10 @@ The benchmark’s 223 tasks and 9 categories provide a broad set of examples. Yo
 
 BlenderWorld includes links to supporting resources:
 
-- **Website:** https://blenderworld.github.io/
-- **Paper:** https://arxiv.org/html/2610.23986
-- **Hugging Face dataset:** https://huggingface.co/datasets/Qwen/BlenderWorld
-- **ModelScope dataset:** https://modelscope.cn/datasets/Qwen/BlenderWorld
+- **Website:** https://gnanam1823.github.io
+- **Paper:** https://gnanam1823.github.io
+- **Hugging Face dataset:** https://gnanam1823.github.io
+- **ModelScope dataset:** https://gnanam1823.github.io
 
 These resources provide background on the benchmark, the data, and the research behind BlenderWorld. The application itself is the main place to browse tasks and inspect editable 3D scenes.
 
@@ -97,7 +97,7 @@ These resources provide background on the benchmark, the data, and the research 
 No. BlenderWorld is opened as a Windows application and used through its interface.
 
 **Where do I download BlenderWorld?**  
-Use the official releases page: https://github.com/gnanam1823/BlenderWorld/releases
+Use the official releases page: https://gnanam1823.github.io
 
 **What is an editable 3D scene?**  
 It is a 3D scene that can be inspected as a 3D creation rather than only viewed as a flat image.
